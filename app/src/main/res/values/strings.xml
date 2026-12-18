@@ -642,3 +642,15 @@
         <item quantity="other"> · %d episodes</item>
     </plurals>
 </resources>
+<string name="wave_mood_for_me">Для меня</string>
+    <string name="wave_mood_energy">Бодрость</string>
+    <string name="wave_mood_calm">Спокойствие</string>
+    <string name="wave_mood_focus">Фокус</string>
+    <string name="wave_mood_night">Ночь</string>
+    <string name="wave_title">Моя волна</string>
+    <string name="wave_subtitle">Персональный поток под твоё настроение</string>
+    <string name="wave_collections">Подборки</string>
+    <string name="wave_playing">Играет</string>
+    <string name="wave_tap_to_play">Нажми, чтобы включить</string>
+    <string name="wave_pause">Пауза</string>
+    <string name="wave_play">Слушать</string>
